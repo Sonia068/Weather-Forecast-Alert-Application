@@ -36,23 +36,6 @@ Individuals and organizations across sectors like logistics, agriculture, and pu
 - API Integration: Open-Meteo (Free Tier)
 - Environment Management: Python-dotenv
 
-## Screenshots
-
-### Current Weather Dashboard
-
-![Current Weather](images/current_weather_dashboard.png)
-
-### 7-Day Forecast Trends
-
-![Forecast Trends](images/forecast_trends.png)
-
-### Alert Condition Analysis
-
-![Alert Analysis](images/alert_analysis.png)
-
-### Weather Data Report
-
-![Weather Report](images/weather_report.png)
 
 ## Demo Video
 
